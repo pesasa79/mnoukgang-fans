@@ -12,6 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Mňoukgang">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
+<script>try { window.NOVY_HRAC = !Object.keys(localStorage).some(k => /mnouk/i.test(k)); } catch (e) {}</script>
 <title>Mňoukgang War</title>
 <style>
   html, body { margin: 0; height: 100%; background: #120d1f url('img/bg_battle.jpg') center / cover no-repeat; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
@@ -4227,5 +4228,6 @@ cv.addEventListener("touchstart", down, { passive: false }); cv.addEventListener
 cv.addEventListener("mousedown", down); addEventListener("mousemove", move); addEventListener("mouseup", up);
 </script>
 <script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));</script>
+<script>(() => { if (location.hostname !== "pesasa79.github.io" || navigator.webdriver) return; const p = n => fetch("https://github.com/pesasa79/mnoukgang-fans/releases/download/pocitadlo/" + n + ".txt", { mode: "no-cors", cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" }).catch(() => {}); addEventListener("load", () => setTimeout(() => { p("spusteni"); if (window.NOVY_HRAC) p("novy_hrac"); }, 3000)); const h = setInterval(() => { try { if (scene === "help") { p("napoveda"); clearInterval(h); } } catch (e) {} }, 1000); })();</script>
 </body>
 </html>
